@@ -74,6 +74,8 @@ For calculate all the possible routes the algorithm will use several function as
 
 3.	Function that by a given point, check all the segment to all the reachable points.-  this segments will represent all the possible routes from the player to a fruit.
 
+After we got all the segments we will play the Dijkstra on it and will get the shortest path to a fruit and will move the player by this path using threads.
+
 ![](https://github.com/moriaMaman/OOP_EX2-EX4/blob/master/fourth.png)
 
 
